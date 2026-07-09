@@ -1,0 +1,6 @@
+{
+  "name": "High-Yield Betting Platform",
+  "description": "A high-performance sports betting and casino platform with real-time odds, dark theme UI, and robust state management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
